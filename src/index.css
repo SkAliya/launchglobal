@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+canvas, .r3f, .react-three-fiber {
+  z-index: 0 !important;
+  position: absolute !important;
+}
+
+canvas {
+  z-index: 0 !important;
+  position: absolute !important;
+  pointer-events: none !important;
+}
+
+.hero-text {
+  color: #ffffff !important;
+  opacity: 1 !important;
+  mix-blend-mode: normal !important;
+  filter: none !important;
+  z-index: 50 !important;
+  position: relative;
+  top:-40px;
+}
